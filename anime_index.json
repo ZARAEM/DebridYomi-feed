@@ -1,0 +1,24 @@
+[
+  {
+    "name": "DebridYomi",
+    "id": 2026081301,
+    "baseUrl": "https://anilist.co",
+    "lang": "all",
+    "typeSource": "single",
+    "iconUrl": "https://raw.githubusercontent.com/ZARAEM/DebridYomi-feed/main/releases/v1.0.100/icon.png",
+    "dateFormat": "",
+    "dateFormatLocale": "",
+    "isNsfw": false,
+    "hasCloudflare": false,
+    "sourceCodeUrl": "https://raw.githubusercontent.com/ZARAEM/DebridYomi-feed/main/releases/v1.0.100/debridyomi.js",
+    "apiUrl": "https://graphql.anilist.co",
+    "version": "1.0.100",
+    "isManga": false,
+    "itemType": 1,
+    "isFullData": false,
+    "appMinVerReq": "",
+    "additionalParams": "",
+    "sourceCodeLanguage": 1,
+    "notes": "Cached debrid streaming for personal use. Credentials are visible in source settings and may be included in backups."
+  }
+]
