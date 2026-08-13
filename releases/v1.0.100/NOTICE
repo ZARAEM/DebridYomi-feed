@@ -1,0 +1,11 @@
+DebridYomi
+Copyright 2026 ZARAEM
+
+The anime catalog and episode-to-torrent discovery design is adapted from the
+Torrentio Anime extension formerly distributed by the Aniyomi extensions
+project, pinned at commit ad842e164582c7ba4fa267c8678ee0c95c029bfc.
+That project is licensed under the Apache License, Version 2.0.
+
+Torrentio, AniList, Kitsu, Real-Debrid, TorBox, and Premiumize are independent
+services. Their names and marks belong to their respective owners. DebridYomi
+is not affiliated with or endorsed by those services.
